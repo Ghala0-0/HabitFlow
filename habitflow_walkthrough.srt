@@ -1,0 +1,19 @@
+1
+00:00:00,300 --> 00:00:05,802
+This is HabitFlow. A simple way to turn daily routines into lasting streaks.
+
+2
+00:00:06,400 --> 00:00:11,806
+Try a habit right on the home page preview, then sign in to your daily dashboard.
+
+3
+00:00:12,600 --> 00:00:17,646
+Add a new habit with a clear goal and category, and mark it done in one tap.
+
+4
+00:00:19,200 --> 00:00:23,718
+Then open Weekly Analytics to watch your completion velocity grow.
+
+5
+00:00:25,400 --> 00:00:29,222
+HabitFlow. Small wins today, habits tomorrow.

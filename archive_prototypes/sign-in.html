@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HabitFlow — Sign In</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.php">
+        <img src="./assets/img/avatar-main.png" alt="HabitFlow Logo" class="brand-logo" style="width:36px;height:36px;">
+        <span>HabitFlow</span>
+      </a>
+      <nav class="nav-links">
+  <a href="index.php">Home</a>
+  <a href="habits.php">Habits</a>
+  <a href="add-habit.php">Add Habit</a>
+  <a href="progress.php">Progress</a>
+  <a href="about.php">About</a>
+  <a class="cta active" href="sign-in.php">Sign In</a>
+</nav>
+
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Sign In</h1>
+      <p class="muted">
+        Enter your credentials to access your account.
+      </p>
+    </section>
+
+    <section class="card">
+      <form class="form" action="sign-in.php" method="post">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="••••••••" required>
+
+        <div class="actions" style="margin-top:14px;">
+          <button type="submit" class="btn primary">Sign In</button>
+          <a href="index.php" class="btn">Back to Home</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2025 HabitFlow — Built for CS2111 Final Project
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HabitFlow — Your Habits</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="./assets/img/avatar-main.png" alt="HabitFlow Logo" class="brand-logo" style="width:36px;height:36px;">
+        <span>HabitFlow</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="habits.html">Habits</a>
+        <a href="add-habit.html">Add Habit</a>
+        <a href="progress.html">Progress</a>
+        <a href="about.html">About</a>
+        <a class="cta" href="sign-in.html">Sign In</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="padding-bottom: 8px;">
+      <h1>Your Habits</h1>
+      <p class="muted">
+        Manage and update the routines you’re building. Edit, delete, or check off completed habits anytime.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="add-habit.html">Add New Habit</a>
+        <a class="btn" href="progress.html">View Progress</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="table-wrapper">
+        <table class="table" aria-label="Habits Table">
+          <thead>
+            <tr>
+              <th>Habit</th>
+              <th>Goal</th>
+              <th>Category</th>
+              <th>Status</th>
+              <th style="width:210px;">Actions</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Drink 8 glasses of water</td>
+              <td>Daily</td>
+              <td>
+                <img src="./assets/img/habit-drop.png" alt="Water habit icon" class="habit-icon">
+                Health
+              </td>
+              <td>
+                <span class="status done">
+                  <img src="./assets/img/status-done.png" alt="" class="status-icon">
+                  On track
+                </span>
+              </td>
+              <td>
+                <div class="actions">
+                  <a class="btn" href="#">Edit</a>
+                  <a class="btn danger" href="#">Delete</a>
+                  <a class="btn warn" href="#">Mark Missed</a>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Study 30 minutes</td>
+              <td>Daily</td>
+              <td>
+                <img src="./assets/img/habit-book.png" alt="Study habit icon" class="habit-icon">
+                Education
+              </td>
+              <td>
+                <span class="status">
+                  <img src="./assets/img/status-done.png" alt="" class="status-icon">
+                  New
+                </span>
+              </td>
+              <td>
+                <div class="actions">
+                  <a class="btn" href="#">Edit</a>
+                  <a class="btn danger" href="#">Delete</a>
+                  <a class="btn" href="#">Log Today</a>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Walk 6,000 steps</td>
+              <td>5 days/week</td>
+              <td>
+                <img src="./assets/img/habit-walk.png" alt="Walking habit icon" class="habit-icon">
+                Fitness
+              </td>
+              <td>
+                <span class="status missed">
+                  <img src="./assets/img/status-missed.png" alt="" class="status-icon">
+                  Falling Behind
+                </span>
+              </td>
+              <td>
+                <div class="actions">
+                  <a class="btn" href="#">Edit</a>
+                  <a class="btn danger" href="#">Delete</a>
+                  <a class="btn warn" href="#">Catch Up</a>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2025 HabitFlow — Built for CS2111 Final Project
+    </div>
+  </footer>
+</body>
+</html>

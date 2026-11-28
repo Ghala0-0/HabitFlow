@@ -1,0 +1,12 @@
+$php = (Get-Command php -ErrorAction SilentlyContinue).Source
+if (-not $php) { $php = @("C:\xampp\php\php.exe", "D:\xampp\php\php.exe", "C:\laragon\bin\php\php.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1 }
+$mysql = (Get-Command mysql -ErrorAction SilentlyContinue).Source
+if (-not $mysql) { $mysql = @("C:\xampp\mysql\bin\mysql.exe", "D:\xampp\mysql\bin\mysql.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1 }
+$mysqld = @("C:\xampp\mysql\bin\mysqld.exe", "D:\xampp\mysql\bin\mysqld.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
+if (-not (Get-Process -Name "mysqld" -ErrorAction SilentlyContinue) -and $mysqld) { Start-Process -FilePath $mysqld -WindowStyle Hidden; Start-Sleep -Seconds 3 }
+$dbPort = 3306; foreach ($p in @(3306, 3406, 3307)) { $c = New-Object System.Net.Sockets.TcpClient; try { $c.Connect("127.0.0.1", $p); $c.Close(); $dbPort = $p; break } catch {} }
+$hasDb = & $mysql -h 127.0.0.1 -P $dbPort -u root -N -B -e "SHOW TABLES FROM webhabit LIKE 'habits';" 2>$null
+if (-not $hasDb) { Get-Content ".\webhabit.sql" | & $mysql -h 127.0.0.1 -P $dbPort -u root }
+$webPort = 8000; foreach ($wp in @(8000, 8080, 8888, 9000)) { $l = $null; try { $l = [System.Net.Sockets.TcpListener]::new([System.Net.IPAddress]::Loopback, $wp); $l.Start(); $l.Stop(); $webPort = $wp; break } catch {} }
+Start-Process "http://127.0.0.1:$webPort/index.php"
+& $php -S "127.0.0.1:$webPort"

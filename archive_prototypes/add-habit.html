@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HabitFlow — Add Habit</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="./assets/img/avatar-main.png" alt="HabitFlow Logo" class="brand-logo" style="width:36px;height:36px;">
+        <span>HabitFlow</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="habits.html">Habits</a>
+        <a class="active" href="add-habit.html">Add Habit</a>
+        <a href="progress.html">Progress</a>
+        <a href="about.html">About</a>
+        <a class="cta" href="sign-in.html">Sign In</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Add a New Habit</h1>
+      <p class="muted">
+        Fill out the form below to create a new habit.
+      </p>
+    </section>
+
+    <section class="card">
+      <h3 style="margin-bottom:10px;">Create Habit</h3>
+      <?php
+  if (!empty($message)) {
+    echo "<p style='color:red;'>" . htmlspecialchars($message) . "</p>";
+  }
+?>
+
+
+      <form action="add-habit.php" method="post" class="form">
+        <label for="habitName">Habit Name</label>
+        <input type="text" id="habitName" name="habitName" required placeholder="e.g., Drink water">
+
+        <label for="habitGoal">Goal</label>
+        <input type="text" id="habitGoal" name="habitGoal" required placeholder="e.g., 8 glasses daily">
+
+        <label for="habitCategory">Category</label>
+        <select id="habitCategory" name="habitCategory" required>
+          <option value="">Choose a category</option>
+          <option value="Health">Health</option>
+          <option value="Fitness">Fitness</option>
+          <option value="Education">Education</option>
+          <option value="Self-Care">Self-Care</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label for="habitFrequency">Frequency</label>
+        <select id="habitFrequency" name="habitFrequency" required>
+          <option value="">How often?</option>
+          <option value="Daily">Daily</option>
+          <option value="Weekly">Weekly</option>
+          <option value="Weekdays">Monday to Friday</option>
+          <option value="Custom">Custom</option>
+        </select>
+
+        <label for="habitNotes">Notes (optional)</label>
+        <textarea id="habitNotes" name="habitNotes" rows="3" placeholder="Anything to motivate yourself..."></textarea>
+
+        <div class="actions" style="margin-top:14px;">
+          <button type="submit" class="btn primary">Add Habit</button>
+          <a href="habits.html" class="btn">Cancel</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2025 HabitFlow — Built for CS2111 Final Project
+    </div>
+  </footer>
+</body>
+</html>

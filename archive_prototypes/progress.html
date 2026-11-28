@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HabitFlow — Progress</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.php">
+        <img src="./assets/img/avatar-main.png" alt="HabitFlow Logo" class="brand-logo" style="width:36px;height:36px;">
+        <span>HabitFlow</span>
+      </a>
+      <nav class="nav-links">
+  <a href="index.php">Home</a>
+  <a href="habits.php">Habits</a>
+  <a href="add-habit.php">Add Habit</a>
+  <a class="active" href="progress.php">Progress</a>
+  <a href="about.php">About</a>
+  <a class="cta" href="sign-in.php">Sign In</a>
+</nav>
+
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="padding-bottom: 12px;">
+      <h1>Progress & Streaks</h1>
+      <p class="muted">
+        View your recent activity and see how consistent you've been this week.
+      </p>
+    </section>
+
+    <section class="card">
+      <h3 style="margin-bottom:10px;">Last 7 Days</h3>
+
+      <div class="table-wrapper">
+        <table class="table" aria-label="Progress Table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Habit</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>2025-11-11</td>
+              <td>Drink 8 glasses of water</td>
+              <td>
+                <span class="status done">
+                  <img src="./assets/img/status-done.png" alt="" class="status-icon">
+                  Done
+                </span>
+              </td>
+            </tr>
+
+            <tr>
+              <td>2025-11-11</td>
+              <td>Walk 6,000 steps</td>
+              <td>
+                <span class="status missed">
+                  <img src="./assets/img/status-missed.png" alt="" class="status-icon">
+                  Missed
+                </span>
+              </td>
+            </tr>
+
+            <tr>
+              <td>2025-11-10</td>
+              <td>Read 10 pages</td>
+              <td>
+                <span class="status done">
+                  <img src="./assets/img/status-done.png" alt="" class="status-icon">
+                  Done
+                </span>
+              </td>
+            </tr>
+
+            <tr>
+              <td>2025-11-09</td>
+              <td>Study 30 minutes</td>
+              <td>
+                <span class="status done">
+                  <img src="./assets/img/status-done.png" alt="" class="status-icon">
+                  Done
+                </span>
+              </td>
+            </tr>
+
+            <tr>
+              <td>2025-11-08</td>
+              <td>Drink 8 glasses of water</td>
+              <td>
+                <span class="status done">
+                  <img src="./assets/img/status-done.png" alt="" class="status-icon">
+                  Done
+                </span>
+              </td>
+            </tr>
+
+            <tr>
+              <td>2025-11-07</td>
+              <td>Walk 6,000 steps</td>
+              <td>
+                <span class="status missed">
+                  <img src="./assets/img/status-missed.png" alt="" class="status-icon">
+                  Missed
+                </span>
+              </td>
+            </tr>
+
+            <tr>
+              <td>2025-11-06</td>
+              <td>Read 10 pages</td>
+              <td>
+                <span class="status done">
+                  <img src="./assets/img/status-done.png" alt="" class="status-icon">
+                  Done
+                </span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="actions" style="margin-top: 14px;">
+        <a class="btn" href="#">Previous</a>
+        <a class="btn" href="#">Next</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2025 HabitFlow — Built for CS2111 Final Project
+    </div>
+  </footer>
+</body>
+</html>

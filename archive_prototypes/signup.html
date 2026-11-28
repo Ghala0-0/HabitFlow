@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HabitFlow — Sign Up</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.php">
+        <img src="./assets/img/avatar-main.png" alt="HabitFlow Logo" class="brand-logo" style="width:36px;height:36px;">
+        <span>HabitFlow</span>
+      </a>
+      <nav class="nav-links">
+  <a href="index.php">Home</a>
+  <a href="habits.php">Habits</a>
+  <a href="add-habit.php">Add Habit</a>
+  <a href="progress.php">Progress</a>
+  <a href="about.php">About</a>
+  <a href="sign-in.php">Sign In</a>
+  <a class="cta active" href="signup.php">Sign Up</a>
+</nav>
+
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Create an Account</h1>
+      <p class="muted">Join HabitFlow and start building habits that last.</p>
+    </section>
+
+    <section class="card">
+      <form class="form" action="signup.php" method="post">
+  <label for="username">Username</label>
+  <input id="username" name="username" type="text" required placeholder="Choose a username">
+
+  <label for="email">Email</label>
+  <input id="email" name="email" type="email" required placeholder="your@email.com">
+
+  <label for="password">Password</label>
+  <input id="password" name="password" type="password" required placeholder="••••••••">
+
+  <button type="submit" class="btn primary">Sign Up</button>
+</form>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2025 HabitFlow — Built for CS2111 Final Project
+    </div>
+  </footer>
+
+</body>
+</html>
